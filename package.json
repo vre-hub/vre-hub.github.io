@@ -40,6 +40,9 @@
       "last 5 safari version"
     ]
   },
+  "resolutions": {
+    "webpack": "5.97.1"
+  },
   "engines": {
     "node": ">=18.0"
   }
