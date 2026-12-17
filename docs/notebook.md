@@ -1,6 +1,10 @@
 # Jupyterhub interface
 
-This service provides the end-user with a Notebook ready-to-be-used and fully integrated with the ESCAPE Data Lake. The service is hosted [here](https://jhub-vre.cern.ch/). 
+:::warning Service decommissioned
+The VRE JupyterHub service (`jhub-vre.cern.ch`) was decommissioned in December 2026. This page is kept as an archive of the former setup. The VRE Rucio data management service is still in operation.
+:::
+
+This service provides the end-user with a Notebook ready-to-be-used and fully integrated with the ESCAPE Data Lake. The service was hosted at `jhub-vre.cern.ch`. 
 
 Please note that the first prototype of the ESCAPE Notebook service - hosted at `escape-notebook.cern.ch` - is obsolete an is no longer accessible.
 

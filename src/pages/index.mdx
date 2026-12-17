@@ -7,12 +7,12 @@ import LatestNews from './LatestNews'
 </center>
 
 # The Virtual Research Environment
-![Dynamic YAML Badge](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvre-hub%2Fvre%2Frefs%2Fheads%2Fmain%2Finfrastructure%2Fcluster%2Fflux%2Fjhub%2Fjhub-release.yaml&query=%24.spec.chart.spec.version&label=JupyterHub%20release&color=%23e66a2d)
-![Dynamic YAML Badge](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvre-hub%2Fvre%2Frefs%2Fheads%2Fmain%2Finfrastructure%2Fcluster%2Fflux%2Freana%2Freana-release.yaml&query=%24.spec.chart.spec.version&label=Reana%20release&color=%23fd3337)
 ![Dynamic YAML Badge](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvre-hub%2Fvre%2Frefs%2Fheads%2Fmain%2Finfrastructure%2Fcluster%2Fflux%2Frucio%2Frucio-servers.yaml&query=%24.spec.values.image.tag&label=Rucio%20release&color=%23474986)
 ![Dynamic YAML Badge](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvre-hub%2Fvre%2Frefs%2Fheads%2Fmain%2Finfrastructure%2Fcluster%2Fflux%2Frucio%2Frucio-servers.yaml&query=%24.spec.chart.spec.version&label=Rucio%20helm%20charts)
 
-Access the VRE platform at https://jhub-vre.cern.ch!
+:::warning Services decommissioned
+The VRE JupyterHub (`jhub-vre.cern.ch`) and REANA (`reana-vre.cern.ch`) services were decommissioned in December 2026. The Rucio data management service is still in operation.
+:::
 
 The Virtual Research Environment is an analysis platform developed at **CERN** serving the needs of scientific communities involved in European Projects. 
 Its scope is to facilitate the development of **end-to-end physics workflows**, providing researchers with access to an **infrastructure** and to the digital content necessary to produce and preserve a scientific result in compliance with **FAIR** principles. 
@@ -20,12 +20,11 @@ The platform's development is aimed at demonstrating how sciences spanning from 
 
 The Virtual Research Environment’s main components are:
 
-
 1. **[AAI](/docs/auth)**: A federated and reliable **Authentication and Authorization** layer 
 2. **[The Rucio Data Lake](/docs/rucio)**: A **federated distributed storage** solution, providing functionalities for data injection and replication through a Data Management framework (Rucio) 
-3. **[Reana](/docs/reana)**: A **computing** cluster supplying the processing power to run full analyses with Reana, a re-analysis software
+3. **[Reana](/docs/reana)** (decommissioned): A **computing** cluster supplying the processing power to run full analyses with Reana, a re-analysis software
 4. **[CVMFS](/docs/cvmfs)**: A read-only file system designed to distribute software, and more.
-5. **[JupyterHub](/docs/notebook)**: An enhanced **notebook interface** with containerised environments to hide the infrastructure’s complexity from the user. 
+5. **[JupyterHub](/docs/notebook)** (decommissioned): An enhanced **notebook interface** with containerised environments to hide the infrastructure’s complexity from the user. 
 
 ![image](../../static/img/VRE-diagram.png)
 

@@ -1,6 +1,8 @@
 # REANA
 
-![Dynamic YAML Badge](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvre-hub%2Fvre%2Frefs%2Fheads%2Fmain%2Finfrastructure%2Fcluster%2Fflux%2Freana%2Freana-release.yaml&query=%24.spec.chart.spec.version&label=Reana%20release&color=%23fd3337)
+:::warning Service decommissioned
+The VRE REANA service (`reana-vre.cern.ch`) was decommissioned in December 2026. This page is kept as an archive of the former setup. The VRE Rucio data management service is still in operation.
+:::
 
 Reana is a software developed at CERN that focuses on the reproducibility and reanalysis of scientific results. It is deployed on the CERN VRE allowing users to run (and re-run) analysis pipelines on the VRE compute resources. 
 
@@ -15,12 +17,10 @@ Please make responsible use of the computing power of the cluster. For heavy com
 
 :::
 
-
 ## CERN VRE Reana deployment
 
 * The current Reana Helm chart version deployed on the VRE cluster is shown on the badge at the top of this page.
-* The Reana manifests deployed on the cluster can be found on the VRE repository - [Reana deployment](https://github.com/vre-hub/vre/tree/main/infrastructure/cluster/flux/reana).
-
+* The Reana manifests deployed on the cluster can be found on the VRE repository - [Reana deployment](https://github.com/vre-hub/vre/tree/6cc1fb3/infrastructure/cluster/flux/reana).
 
 ### Installation of the REANA VRE instance
 (*Special thanks to Elena G. for the drafting of this documentation*)
@@ -45,7 +45,7 @@ openstack server set --property landb-alias=jhub-vre--load-3-,reana-vre--load-3-
 4. Apply the `reana-ingress.yaml` manually. The `letsencrypt` annotation should create the secret `cert-manager-tls-ingress-secret-reana` automatically.
 5. Configure Reana to use your identity provider. For this, follow the instructions on the [Reana official docs](https://github.com/reanahub/docs.reana.io/pull/151/files).
 For the ESCAPE IAM idP the OpenID configuration is can be found [here](https://iam-escape.cloud.cnaf.infn.it/.well-known/openid-configuration).
-The secrets of the IAM client acting on behalf of the application are stored in the `reana-vre-iam-client` secrets, deployed by the `create-reana-secrets.sh` ([link](https://github.com/vre-hub/vre/blob/main/infrastructure/scripts/reana_secrets.sh) to the script on the VRE repo).
+The secrets of the IAM client acting on behalf of the application are stored in the `reana-vre-iam-client` secrets, deployed by the `create-reana-secrets.sh` ([link](https://github.com/vre-hub/vre/blob/6cc1fb3/infrastructure/scripts/reana_secrets.sh) to the script on the VRE repo).
 You can then see that the users get created in the DB, also the charts has an option to specify email notification whenever a new user requests a token.
 
 Some useful Reana commands to deal with users:

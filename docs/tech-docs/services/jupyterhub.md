@@ -1,12 +1,14 @@
 # JupyterHub
 
-![Dynamic YAML Badge](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvre-hub%2Fvre%2Frefs%2Fheads%2Fmain%2Finfrastructure%2Fcluster%2Fflux%2Fjhub%2Fjhub-release.yaml&query=%24.spec.chart.spec.version&label=JupyterHub%20release&color=%23e66a2d)
+:::warning Service decommissioned
+The VRE JupyterHub service (`jhub-vre.cern.ch`) was decommissioned in December 2026. This page is kept as an archive of the former setup. The VRE Rucio data management service is still in operation.
+:::
 
 The JupyterHub service is deployed on the VRE cluster using the upstream [Zero to JupyterHub](https://github.com/jupyterhub/zero-to-jupyterhub-k8s) (`z2jh`) Helm charts. The cluster and the manifest are kept synchronised via Flux.
 
 * The current `z2jh` Helm chart version deployed on the CERN VRE is depicted on the badge at the top of this page.
   * The Application version can be checked on the [official `z2jh` Helm chart repository](https://hub.jupyter.org/helm-chart/#jupyterhub).
-* The JupyterHub manifest deployed on the VRE can be found on the VRE repository - [JupyterHub deployment](https://github.com/vre-hub/vre/blob/main/infrastructure/cluster/flux/jhub/jhub-release.yaml).
+* The JupyterHub manifest deployed on the VRE can be found on the VRE repository - [JupyterHub deployment](https://github.com/vre-hub/vre/blob/6cc1fb3/infrastructure/cluster/flux/jhub/jhub-release.yaml).
 
 For general details on the deployment of JupyterHub, we refer the user to the official documentation of [Zero to JupyterHub with Kubernetes](https://z2jh.jupyter.org/en/stable/index.html).
 
