@@ -1,7 +1,7 @@
 # Reana cluster
 
 :::warning Service decommissioned
-The VRE REANA service (`reana-vre.cern.ch`) was decommissioned in December 2026. This page is kept as an archive of the former setup. The VRE Rucio data management service is still in operation.
+The VRE REANA service (`reana-vre.cern.ch`) was decommissioned in December 2026. This page is kept as an archive of the former setup. Use the services of the [CERN EOSC Node](https://eosc.cern/services) instead. The VRE Rucio data management service is still in operation.
 :::
 
 The cluster was hosted at `reana-vre.cern.ch`. You can use your X509 certificate to authenticate through IAM. 

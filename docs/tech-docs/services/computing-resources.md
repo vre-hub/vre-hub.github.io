@@ -1,7 +1,7 @@
 # REANA
 
 :::warning Service decommissioned
-The VRE REANA service (`reana-vre.cern.ch`) was decommissioned in December 2026. This page is kept as an archive of the former setup. The VRE Rucio data management service is still in operation.
+The VRE REANA service (`reana-vre.cern.ch`) was decommissioned in December 2026. This page is kept as an archive of the former setup. Use the services of the [CERN EOSC Node](https://eosc.cern/services) instead. The VRE Rucio data management service is still in operation.
 :::
 
 Reana is a software developed at CERN that focuses on the reproducibility and reanalysis of scientific results. It is deployed on the CERN VRE allowing users to run (and re-run) analysis pipelines on the VRE compute resources. 

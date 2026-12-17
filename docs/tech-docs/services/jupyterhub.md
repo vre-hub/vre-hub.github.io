@@ -1,7 +1,7 @@
 # JupyterHub
 
 :::warning Service decommissioned
-The VRE JupyterHub service (`jhub-vre.cern.ch`) was decommissioned in December 2026. This page is kept as an archive of the former setup. The VRE Rucio data management service is still in operation.
+The VRE JupyterHub service (`jhub-vre.cern.ch`) was decommissioned in December 2026. This page is kept as an archive of the former setup. Use the services of the [CERN EOSC Node](https://eosc.cern/services) instead. The VRE Rucio data management service is still in operation.
 :::
 
 The JupyterHub service is deployed on the VRE cluster using the upstream [Zero to JupyterHub](https://github.com/jupyterhub/zero-to-jupyterhub-k8s) (`z2jh`) Helm charts. The cluster and the manifest are kept synchronised via Flux.

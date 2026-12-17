@@ -49,10 +49,12 @@ Manual operations on the DB are dangerous. Please make sure you have a backup of
 The following actions can used when not being able to upgrade the DB automatically (see some errors and examples [below](#rucio-conveyor-daemons-and-db-errors-examples)).
 
 1. Go to your dev environment and clone the rucio project.
-2. Follow the [alembic tutorial](https://alembic.sqlalchemy.org/en/latest/tutorial.html#) and create a new `alembic.ini` file. 
+2. Follow the [alembic tutorial](https://alembic.sqlalchemy.org/en/latest/tutorial.html#) and create a new `alembic.ini` file in the root of the repository. Avoid running `alembic` directly from the `lib/rucio/db/sqla` directory as it can cause Python module shadowing (e.g., circular `ImportError` or `ModuleNotFoundError: No module named 'rucio.db'`).
 ```bash
 git clone git@github.com:rucio/rucio.git
-cd /rucio/lib/rucio/db/sqla
+cd rucio
+# It is recommended to install rucio in editable mode to avoid module resolution errors
+pip install -e .
 alembic init alembic
 ```
 3. This command will create an `alembic.ini` file and an `alembic` subdirectory with the files and subdirectories described in the tutorial.
