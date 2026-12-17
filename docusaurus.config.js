@@ -107,12 +107,12 @@ const config = {
             {
               type: 'doc', // This is a preset regarding the type of document, please update if needed
               docId: 'notebook', // The ID of the corresponding document. This should match with what you wrote in the document header.
-              label: 'JupyterHub', // The title that will appear on the menu
+              label: 'JupyterHub (decommissioned)', // The title that will appear on the menu
             },
             {
               type: 'doc', // This is a preset regarding the type of document, please update if needed
               docId: 'reana', // The ID of the corresponding document. This should match with what you wrote in the document header.
-              label: 'REANA', // The title that will appear on the menu
+              label: 'REANA (decommissioned)', // The title that will appear on the menu
             },
             {
               type: 'doc', // This is a preset regarding the type of document, please update if needed
